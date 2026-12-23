@@ -1,6 +1,5 @@
 # Income Prediction on the UCI Adult Dataset
-
-Advanced Machine Learning final project (ESSEC & CentraleSupélec, MSc DSBA).
+.
 Predicts whether annual income exceeds $50K. Logistic regression, linear SVM,
 random forest, LDA and QDA are implemented from scratch in NumPy; XGBoost,
 LightGBM and CatBoost are used from their libraries.
