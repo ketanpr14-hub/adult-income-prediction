@@ -1,0 +1,20 @@
+# Environment
+.venv/
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated outputs
+models/*.joblib
+catboost_info/
+data/processed/
+
+# Raw data (see README for download instructions)
+data/adult/
+
+# OS / editor
+.DS_Store
+Thumbs.db

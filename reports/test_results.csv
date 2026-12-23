@@ -1,0 +1,3 @@
+threshold,auc,f1,precision,recall,accuracy,rmse,mae
+default_0.5,0.9331,0.7289,0.7961,0.6722,0.8795,0.2908,0.1752
+tuned,0.9331,0.7394,0.7249,0.7545,0.8719,0.2908,0.1752

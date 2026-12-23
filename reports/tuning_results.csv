@@ -1,0 +1,4 @@
+model,best_cv_auc,clf__colsample_bytree,clf__learning_rate,clf__max_depth,clf__min_child_weight,clf__n_estimators,clf__reg_lambda,clf__subsample,clf__min_child_samples,clf__num_leaves,clf__subsample_freq,clf__depth,clf__iterations,clf__l2_leaf_reg
+xgb,0.9268591254274952,0.6836286482950855,0.05063374557672957,4.0,3.0,462.0,0.4364516946807793,0.9268888800804863,,,,,,
+lgbm,0.9266880460306858,0.7836995567863468,0.0271747096730583,,,330.0,0.0016813042706040676,0.8887995089067299,33.0,36.0,1.0,,,
+cb,0.9277418164687624,,0.024878734419814436,,,,,,,,,5.0,1255.0,1.5254729458052607
